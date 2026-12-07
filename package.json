@@ -1,0 +1,11 @@
+{
+  "name": "@awesamarth/milu",
+  "version": "0.0.1",
+  "description": "milü: a lean, batteries-included distribution of the Pi coding agent (early; name reserved)",
+  "license": "MIT",
+  "author": "Samarth Saxena",
+  "repository": { "type": "git", "url": "git+https://github.com/awesamarth/milu.git" },
+  "keywords": ["pi", "pi-coding-agent", "coding-agent", "distribution"],
+  "publishConfig": { "access": "public" },
+  "files": ["README.md", "LICENSE"]
+}
